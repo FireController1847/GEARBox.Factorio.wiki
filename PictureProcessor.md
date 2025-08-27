@@ -135,7 +135,7 @@ In addition to the files, the output provides us with some extremely helpful inf
 
 The values that will matter to us here are the "Suggested offset for image alignment" and "Suggested offset for shadow alignment." For example, in the wooden fence, we might have a picture field which is based on the wall, like so:
 
-```json
+```js
 layers = {
   {
     filename = "__base__/graphics/entity/wall/wall-single.png",
