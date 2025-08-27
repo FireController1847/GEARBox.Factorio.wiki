@@ -170,7 +170,7 @@ We'll need to update the `filename`, `width`, `height`, `variation_count`/`line_
 Taking this information to process the previous response, our new outputted file would appear as follows:
 
 
-```json
+```js
 layers = {
   {
     filename = "__ourmod__wooden-fence-horizontal.png",
