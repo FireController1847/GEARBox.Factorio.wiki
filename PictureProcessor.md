@@ -81,7 +81,7 @@ If we instead wanted to provide each variant individually, we could also do so:
 .\PictureProcessor --textures ./WoodenFence/wooden-fence-horizontal-variant1.png ./WoodenFence/wooden-fence-horizontal-variant2.png ./WoodenFence/wooden-fence-horizontal-variant3.png --shadow ./WoodenFence/wooden-fence-horizontal-shadow.png --scale 1.2 --alignment bottom-center
 ```
 
-### Understanding the Output
+### 3) Understanding the Output
 
 The output of our command will appear as follows:
 
@@ -127,7 +127,7 @@ And two new files will be written to disk:
 
 These files are your new texture files which can be used directly in your mod.
 
-### Alignment Output
+### 4) Alignment Output
 
 In addition to the files, the output provides us with some extremely helpful information based on our inputs. The reason we provide an `--alignment` argument is to help us position the texture and shadow correctly in the game.
 
