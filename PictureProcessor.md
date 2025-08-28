@@ -2,8 +2,6 @@ The PictureProcessor utility is designed to help take exports of 3D models and c
 
 ## How to Use
 
-> For the following explanation, assume we have the `PictureProcessor.exe` application in our `Downloads/` folder. We also have a `Downloads/Renders` folder.
-
 The PictureProcessor has two primary modes: one texture and multi-textures. It detects between them automatically depending on the provided input. The structure of the command is as follows:
 ```console
 Description:
