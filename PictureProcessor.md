@@ -1,5 +1,3 @@
-# PictureProcessor
-
 The PictureProcessor utility is designed to help take exports of 3D models and convert them into Factorio textures with associated suggested alignment values for the offset. It also calculates alignment between a 3D model's export and the associated shadow export.
 
 ## How to Use
